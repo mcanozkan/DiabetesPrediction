@@ -1,0 +1,145 @@
+/* GENEL SAYFA TASARIMI */
+
+.block-container {
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+}
+
+/* BASLIKLAR */
+
+h1, h2, h3 {
+    color: #16324F;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* ISTATISTIK KARTLARI */
+
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE5ED;
+    border-top: 4px solid #0D9488;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 4px 12px rgba(15, 76, 129, 0.06);
+    min-height: 120px;
+}
+
+[data-testid="stMetricValue"] {
+    color: #0F4C81;
+    font-weight: 700;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #526C80;
+    font-weight: 500;
+}
+
+/* BUTONLAR */
+
+.stButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+    min-height: 44px;
+    padding: 10px 24px;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    box-shadow: 0 4px 12px rgba(15, 76, 129, 0.15);
+}
+
+/* VERI INDIRME BUTONU */
+
+.stDownloadButton > button {
+    background-color: #FFFFFF;
+    color: #0F4C81;
+    border: 1px solid #0F4C81;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* VERI GIRIS ALANLARI */
+
+[data-testid="stNumberInput"] {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid #DCE5ED;
+}
+
+/* TABLOLAR */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #DCE5ED;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* SOL NAVIGASYON MENUSU */
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #FFFFFF;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 8px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    padding: 8px 10px;
+    border-radius: 7px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background-color: #1E4A66;
+}
+
+/* BILDIRIM ALANLARI */
+
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* PROFESYONEL ANA SAYFA BASLIGI */
+
+.hero-section {
+    background: linear-gradient(
+        120deg,
+        #0F4C81,
+        #0D7377
+    );
+    padding: 36px;
+    border-radius: 14px;
+    margin-bottom: 28px;
+    box-shadow: 0 5px 18px rgba(15, 76, 129, 0.12);
+}
+
+.hero-label {
+    color: #B9E9E5;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero-section h1 {
+    color: #FFFFFF;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.hero-section p {
+    color: #E1EDF6;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.hero-tech {
+    color: #C5E4EB;
+    font-size: 13px;
+    margin-top: 18px;
+}
