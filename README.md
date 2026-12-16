@@ -282,3 +282,73 @@ Bu proje eğitim ve araştırma amacıyla geliştirilmiştir. Tıbbi tanı, teda
 
 ### 9. PostgreSQL Veritabanı
 ![Veritabanı](screenshots/database.png)
+## Docker ile PostgreSQL Kurulumu
+
+Projenin veritabanı altyapısı Docker ve Docker Compose kullanılarak yapılandırılmıştır. PostgreSQL 17, bağımsız bir container içerisinde çalışmaktadır.
+
+### Docker Özellikleri
+
+- PostgreSQL 17
+- Docker Compose
+- Otomatik tablo oluşturma
+- Docker Volume ile kalıcı veri depolama
+- Ortam değişkenleri ile veritabanı bağlantısı
+- 5434 numaralı yerel bağlantı portu
+
+### 1. Ortam Değişkenlerinin Hazırlanması
+
+`.env.example` dosyasını `.env` adıyla kopyalayın ve kendi veritabanı şifrenizi belirleyin.
+
+### 2. PostgreSQL Container Başlatma
+
+Docker Desktop uygulamasını başlatın.
+
+```bash
+docker compose up -d
+```
+
+### 3. Container Durumunu Kontrol Etme
+
+```bash
+docker ps
+```
+
+### 4. Veri Setini PostgreSQL'e Aktarma
+
+Python bağımlılıklarını yükledikten sonra aşağıdaki komutu çalıştırın:
+
+```bash
+python import_data.py
+```
+
+Bu işlem 768 diyabet kaydını PostgreSQL veritabanına aktarır.
+
+### 5. Streamlit Uygulamasını Başlatma
+
+```bash
+python -m streamlit run app.py
+```
+
+Uygulamaya http://localhost:8501 adresinden erişilebilir.
+
+### 6. Docker Container'ı Durdurma
+
+```bash
+docker compose down
+```
+
+Veriler Docker Volume içerisinde kalıcı olarak saklanmaktadır.
+
+## Docker Entegrasyonu Ekran Görüntüleri
+
+### Docker Container
+
+![Docker Container](screenshots/docker_container.png)
+
+### PostgreSQL Tabloları ve Veri Kayıtları
+
+![Docker Database](screenshots/docker_database.png)
+
+### Tahmin Sonucunun Docker Veritabanına Kaydedilmesi
+
+![Docker Prediction](screenshots/docker_prediction.png)
